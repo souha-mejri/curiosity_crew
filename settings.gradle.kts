@@ -13,6 +13,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "forgot"
+rootProject.name = "groupe"
 include(":app")
  

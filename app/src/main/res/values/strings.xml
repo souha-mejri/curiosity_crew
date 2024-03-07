@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">forgot</string>
+    <string name="app_name">group</string>
+
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="username">Username</string>
+    <string name="signup">signup</string>
+
 </resources>

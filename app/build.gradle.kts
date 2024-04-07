@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.groupe"
+    namespace = "com.example.formation"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.groupe"
+        applicationId = "com.example.formation"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

@@ -13,6 +13,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "groupe"
+rootProject.name = "Formation"
 include(":app")
  
